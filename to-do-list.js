@@ -1,4 +1,4 @@
-const myArray = JSON.parse(localStorage.getItem('sarray'));
+const myArray = JSON.parse(localStorage.getItem('sarray')) || [];
 
 
 // loop1();
